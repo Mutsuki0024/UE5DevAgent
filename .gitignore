@@ -1,0 +1,30 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# User-specific
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
